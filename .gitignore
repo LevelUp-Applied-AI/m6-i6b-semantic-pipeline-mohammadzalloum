@@ -9,6 +9,9 @@ __pycache__/
 venv/
 ENV/
 
+# Environment variables
+.env
+
 # IDE
 .vscode/
 .idea/
@@ -17,6 +20,9 @@ ENV/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
 
 # OS
 .DS_Store
@@ -27,6 +33,9 @@ Thumbs.db
 dist/
 build/
 
-# Model cache
+# Model / package cache
 .cache/
 .cache/huggingface/
+
+# Generated semantic search index
+semantic_index/
